@@ -3,7 +3,7 @@
 **Plataformas Linguísticas** is a platform-oriented initiative for the development, maintenance, and coordination of open digital infrastructures for linguistic and digital humanities research.
 
 This GitHub organization hosts the technical repositories behind the projects presented at  
-👉 https://portal.plataformaslinguisticas.org
+👉 [https://portal.plataformaslinguisticas.org](https://terradoc.org)
 
 The focus here is on **infrastructure, data stewardship, and long-term sustainability**, rather than on single-purpose tools or short-lived research code.
 
